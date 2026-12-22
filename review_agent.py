@@ -11,6 +11,6 @@ def review_agent():
     ]
     prompt = "Briefly list likes and dislikes:\n" + "\n".join(reviews)
     response = client.models.generate_content(
-        model="gemini-3.8-flash", contents=prompt
+        model="gemini-3.5-flash-lite", contents=prompt
     )
     return response.text
